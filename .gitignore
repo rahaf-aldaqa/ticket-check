@@ -1,0 +1,17 @@
+# Dependencies and build output
+node_modules/
+dist/
+
+# Forge
+/.forge/
+
+# Logs and system files
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+
+# Local backups and personal files
+backup*/
+Claude outputs/
+.env*
