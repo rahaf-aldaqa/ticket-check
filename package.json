@@ -1,0 +1,27 @@
+{
+  "name": "jira-issue-panel-ui-kit",
+  "version": "1.1.54-next.4",
+  "main": "index.js",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "lint": "eslint src/**/*",
+    "test": "node --test tests/analysis.test.mjs tests/resolver.test.mjs"
+  },
+  "devDependencies": {
+    "eslint": "^8.56.0",
+    "eslint-plugin-react-hooks": "^4.6.0"
+  },
+  "dependencies": {
+    "@forge/api": "8.5.1",
+    "@forge/bridge": "7.4.0",
+    "@forge/llm": "1.1.0",
+    "@forge/react": "12.6.0",
+    "@forge/resolver": "2.0.2",
+    "react": "^18.2.0",
+    "tslib": "^2.9.1"
+  },
+  "overrides": {
+    "tslib": "^2.9.1"
+  }
+}

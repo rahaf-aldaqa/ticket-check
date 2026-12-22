@@ -1,0 +1,38 @@
+modules:
+  jira:issuePanel:
+    - key: ticket-check-hello-world-issue-panel
+      resource: main
+      resolver:
+        function: resolver
+      render: native
+      title: Ticket Check
+      icon: resource:assets;logo.svg
+  llm:
+    - key: ticket-check-llm
+      model:
+        - claude
+  function:
+    - key: resolver
+      handler: index.handler
+resources:
+  - key: main
+    path: src/frontend/index.jsx
+  - key: assets
+    path: static
+permissions:
+  scopes:
+    - read:jira-work
+    - write:jira-work
+    - read:page:confluence
+    - manage:jira-project
+app:
+  runtime:
+    name: nodejs24.x
+    memoryMB: 256
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/2e1a1579-cc24-4a5e-9191-d0d033d744d8
+  compatibility:
+    jira:
+      required: true
+    confluence:
+      required: false
